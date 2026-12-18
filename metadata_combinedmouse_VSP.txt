@@ -1,0 +1,840 @@
+sample_name	mouse_origid	Age_at_first_inoc_(wks)	paired_samples	Infections	compare_sites	tp	Line	Timepoint	Sample_or_Control	Batch	Batch_specifics	Group	Generation	Line_F	Line_F_TP	Site	Condition	Original	pcoa_lines	pcoa_ages	pcoa_generations	Transfer	observed_features	shannon_entropy
+fBIP001VS	fBIP001		No	No	No	0	Conventional	BL	True Sample	CMMR_HVM	CMMR_fBIP	ConventionalBL	Fx	ConventionalBL_Fx	Conventional_FxBL	vaginal	anaerobic	NA	No	No	No	No	5	0.58281734
+fBIP002VS	fBIP002		No	No	No	0	Conventional	BL	True Sample	CMMR_HVM	CMMR_fBIP	ConventionalBL	Fx	ConventionalBL_Fx	Conventional_FxBL	vaginal	anaerobic	NA	No	No	No	No	9	0.145551
+fBIP003VS	fBIP003		No	No	No	0	Conventional	BL	True Sample	CMMR_HVM	CMMR_fBIP	ConventionalBL	Fx	ConventionalBL_Fx	Conventional_FxBL	vaginal	anaerobic	NA	No	No	No	No	15	0.29042565
+fBIP004VS	fBIP004		No	No	No	0	Conventional	BL	True Sample	CMMR_HVM	CMMR_fBIP	ConventionalBL	Fx	ConventionalBL_Fx	Conventional_FxBL	vaginal	anaerobic	NA	No	No	No	No	19	0.90486802
+fBIP012VS	fBIP012		No	No	No	0	Conventional	BL	True Sample	CMMR_HVM	CMMR_fBIP	ConventionalBL	Fx	ConventionalBL_Fx	Conventional_FxBL	vaginal	anaerobic	NA	No	No	No	No	4	1.62932779
+fBIP013VS	fBIP013		No	No	No	0	Conventional	BL	True Sample	CMMR_HVM	CMMR_fBIP	ConventionalBL	Fx	ConventionalBL_Fx	Conventional_FxBL	vaginal	anaerobic	NA	No	No	No	No	21	3.4048227
+fBIP014VS	fBIP014		No	No	No	0	Conventional	BL	True Sample	CMMR_HVM	CMMR_fBIP	ConventionalBL	Fx	ConventionalBL_Fx	Conventional_FxBL	vaginal	anaerobic	NA	No	No	No	No	11	0.02581618
+fBIP015VS	fBIP015		No	No	No	0	Conventional	BL	True Sample	CMMR_HVM	CMMR_fBIP	ConventionalBL	Fx	ConventionalBL_Fx	Conventional_FxBL	vaginal	anaerobic	NA	No	No	No	No	4	1.85185981
+fBIP024VS	fBIP024		No	No	No	0	Conventional	BL	True Sample	CMMR_HVM	CMMR_fBIP	ConventionalBL	Fx	ConventionalBL_Fx	Conventional_FxBL	vaginal	anaerobic	NA	No	No	No	No	3	0.25081447
+fBIP025VS	fBIP025		No	No	No	0	Conventional	BL	True Sample	CMMR_HVM	CMMR_fBIP	ConventionalBL	Fx	ConventionalBL_Fx	Conventional_FxBL	vaginal	anaerobic	NA	No	No	No	No	13	0.43221438
+fBIP026VS	fBIP026		No	No	No	0	Conventional	BL	True Sample	CMMR_HVM	CMMR_fBIP	ConventionalBL	Fx	ConventionalBL_Fx	Conventional_FxBL	vaginal	anaerobic	NA	No	No	No	No	4	1.95731731
+fBIP022VS	fBIP022		No	No	No	0	GF	BL	True Sample	CMMR_HVM	CMMR_fBIP	GFBL	F1	GFBL_F1	GF_F1BL	vaginal	anaerobic	NA	No	No	No	No	12	3.30969027
+fBIP023VS	fBIP023		No	No	No	0	GF	BL	True Sample	CMMR_HVM	CMMR_fBIP	GFBL	F1	GFBL_F1	GF_F1BL	vaginal	anaerobic	NA	No	No	No	No	6	2.47259236
+fBIP010VS	fBIP010		No	No	No	0	GF	BL	True Sample	CMMR_HVM	CMMR_fBIP	GFBL	Fx	GFBL_Fx	GF_FxBL	vaginal	anaerobic	NA	No	No	No	No	3	1.55227872
+fBIP011VS	fBIP011		No	No	No	0	GF	BL	True Sample	CMMR_HVM	CMMR_fBIP	GFBL	Fx	GFBL_Fx	GF_FxBL	vaginal	anaerobic	NA	No	No	No	No	5	1.94244112
+AIGHH02A0	AIGHH02	13.42857143	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	21	3.45284938
+AIGHH03A0	AIGHH03	12.42857143	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	6	2.25119643
+AIGHH06A0	AIGHH06	13.71428571	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	10	1.72035436
+AIGHH08A0	AIGHH08	13.57142857	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	23	1.66981049
+AIGHH09A0	AIGHH09	13.71428571	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	11	2.25620712
+AIGHH11A0	AIGHH11	13.42857143	No	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	7	0.23770314
+AIGHH12A0	AIGHH12	13.71428571	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	6	2.25838161
+AIGHH21A0	AIGHH21	9.428571429	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	15	1.47517883
+AIGHH22A0	AIGHH22	11	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	3	1.36738102
+AIGHH23A0	AIGHH23	8.142857143	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	7	2.00471494
+AIGHH24A0	AIGHH24	7.714285714	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	2	0.2806459
+AIGHH29A0	AIGHH29	9.428571429	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	14	1.57129699
+AIGHH30A0	AIGHH30	9.714285714	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	16	1.96822762
+AIGHH31A0	AIGHH31	9.714285714	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	15	1.20771175
+AIGHH32A0	AIGHH32	7.714285714	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	16	0.05934642
+AIGHH33A0	AIGHH33	9.428571429	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	8	1.87965702
+AIGHH34A0	AIGHH34	9.714285714	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	11	0.57295118
+AIGHH35A0	AIGHH35	8.142857143	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	9	2.68687264
+AIGHH36A0	AIGHH36	7.285714286	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	14	2.33196002
+AIGHH37A0	AIGHH37	7.285714286	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	8	2.41901028
+AIGHH42A0	AIGHH42	7.285714286	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	12	1.49049146
+AIGHH43A0	AIGHH43	6.428571429	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	16	1.4493007
+AIGHH45A0	AIGHH45	6.571428571	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	9	1.32350051
+AIGHH46A0	AIGHH46	6.428571429	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	9	2.4849201
+AIGHH47A0	AIGHH47	6.428571429	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	17	2.45489194
+AIGHH48A0	AIGHH48	7.285714286	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	8	2.60208105
+AIGHH50A0	AIGHH50	7.285714286	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	14	2.37778078
+AIGHH52A0	AIGHH52	7	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	6	2.16475531
+AIGHH53A0	AIGHH53	6.714285714	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	9	2.83568618
+AIGHH56A0	AIGHH56	6.714285714	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	11	1.62472285
+AIGHH57A0	AIGHH57	6.857142857	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	20	3.99222039
+AIGHH58A0	AIGHH58	7.428571429	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	8	2.11678538
+AIGHH59A0	AIGHH59	7	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	14	0.06166084
+AIGHH60A0	AIGHH60	7.428571429	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	5	0.17770239
+AIGHH61A0	AIGHH61	6.857142857	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	7	2.65344004
+AIGHH64A0	AIGHH64	7	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	10	2.60073899
+AIGHH67A0	AIGHH67	6.857142857	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	6	1.75104095
+AIGHH68A0	AIGHH68	7.142857143	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	7	2.44304845
+AIGHH69A0	AIGHH69	6.857142857	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	116	4.8932722
+AIGHH70A0	AIGHH70	7.714285714	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	18	3.76342858
+AIGHH71A0	AIGHH71	7.428571429	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	4	1.69285444
+AIGHH73A0	AIGHH73	6.285714286	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	23	1.73085945
+AIGHH74A0	AIGHH74	7.428571429	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	7	2.05327151
+AIGHH75A0	AIGHH75	7.428571429	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	19	1.79320611
+AIGHH78A0	AIGHH78	13	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	3	0.92192809
+AIGHH79A0	AIGHH79	13	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	5	0.34555899
+AIGHH80A0	AIGHH80	13.42857143	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	12	1.06876735
+AIGHH81A0	AIGHH81	13.42857143	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	8	1.65142689
+AIGHH93A0	AIGHH93	10.42857143	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	31	1.83726006
+AIGHH94A0	AIGHH94	10.42857143	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	15	2.99358226
+AIGHH95A0	AIGHH95	10.42857143	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	10	2.76058474
+AIGHH96A0	AIGHH96	9.714285714	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	12	2.91634873
+AIGHH97A0	AIGHH97	9.714285714	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	2	1
+AIGHH98A0	AIGHH98	9.714285714	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbA0	Fx	HMb_Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	No	16	1.05420059
+Agedexp205	Agedexp205	67.85714286	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	13	1.06359602
+Agedexp206	Agedexp206	64	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	4	0.08859226
+Agedexp207	Agedexp207	50.71428571	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	6	2.25034345
+Agedexp208	Agedexp208	64	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	15	3.63218418
+Agedexp209	Agedexp209	50.42857143	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	6	2.13561457
+Agedexp210	Agedexp210	50.71428571	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	10	2.66715212
+Agedexp211	Agedexp211	50.42857143	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	10	2.71788825
+Agedexp212	Agedexp212	50.42857143	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	11	3.09215701
+Agedexp313	Agedexp313	47.71428571	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	11	3.01193027
+Agedexp314	Agedexp314	47.71428571	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	13	0.53695426
+Agedexp315	Agedexp315	57	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	13	1.27308365
+Agedexp316	Agedexp316	49.85714286	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	11	1.77159434
+Agedexp427	Agedexp427	42.42857143	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	9	2.96425269
+Agedexp428	Agedexp428	42.42857143	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	8	2.54536462
+Agedexp429	Agedexp429	42.28571429	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	9	2.57973067
+Agedexp432	Agedexp432	42.42857143	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	5	1.91137536
+Agedexp433	Agedexp433	42.42857143	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	17	3.76032175
+Agedexp434	Agedexp434	40.42857143	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	13	2.3625268
+Agedexp435	Agedexp435	46.85714286	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	7	2.37918303
+Agedexp436	Agedexp436	46.85714286	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	21	3.17168619
+Agedexp437	Agedexp437	41	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	11	3.25916084
+AgedHMB1	AgedHMB1	52.42857143	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	4	0.6697495
+AgedHMB2	AgedHMB2	52.42857143	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	11	1.59821961
+AgedHMB3	AgedHMB3	52.42857143	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	1	0
+AgedHMB4	AgedHMB4	52.42857143	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	7	1.96186158
+AgedHMB4829YEAR	4829	#REF!	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	22	2.29905611
+AgedHMB4837YEAR	4837	#REF!	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	4	1.39463881
+AgedHMB4928YEAR	4928	#REF!	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	2	0.78469847
+AgedHMB4993YEAR	4993	#REF!	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	16	2.05837943
+AgedHMB4998YEAR	4998	#REF!	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	4	0.92157338
+AgedHMB5	AgedHMB5	51.42857143	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	2	0.00683522
+AgedHMB5145YEAR	5145	#REF!	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	9	2.42780791
+AgedHMB6	AgedHMB6	51.42857143	No	No	No	50	HMb	Aged	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxAged	vaginal	anaerobic	NA	No	Yes	No	No	7	1.87164559
+AIGHH01D0	AIGHH01	14	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	8	2.45578877
+AIGHH02D0	AIGHH02	13.42857143	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	7	1.72141436
+AIGHH03D0	AIGHH03	12.42857143	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	22	0.02233097
+AIGHH04D0	AIGHH04	13.42857143	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	15	0.61435672
+AIGHH05A16	AIGHH05	12.42857143	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	7	1.30188692
+AIGHH05D0	AIGHH05	12.42857143	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	10	1.24617822
+AIGHH06D0	AIGHH06	13.71428571	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	9	2.56747361
+AIGHH07D0	AIGHH07	14	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	4	1.4907804
+AIGHH08D0	AIGHH08	13.57142857	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	4	1.19670964
+AIGHH09D0	AIGHH09	13.71428571	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	8	2.11326756
+AIGHH100D0	AIGHH100	10.42857143	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	9	1.94757563
+AIGHH101D0	AIGHH101	10.42857143	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	11	0.04378796
+AIGHH102D0	AIGHH102	10.42857143	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	10	0.01016834
+AIGHH12D0	AIGHH12	13.71428571	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	9	2.35832097
+AIGHH13D0	AIGHH13	11	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	8	1.08918337
+AIGHH14D0	AIGHH14	10.85714286	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	8	1.01079757
+AIGHH17D0	AIGHH17	11	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	13	3.37605215
+AIGHH18D0	AIGHH18	11	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	10	3.00306968
+AIGHH19D0	AIGHH19	11	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	9	2.57963305
+AIGHH20D0	AIGHH20	11	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	10	1.4957317
+AIGHH21D0	AIGHH21	9.428571429	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	7	1.66473148
+AIGHH22D0	AIGHH22	11	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	11	1.24419428
+AIGHH23D0	AIGHH23	8.142857143	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	10	1.81133758
+AIGHH24D0	AIGHH24	7.714285714	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	17	1.15315712
+AIGHH29D0	AIGHH29	9.428571429	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	1	0
+AIGHH30D0	AIGHH30	9.714285714	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	6	1.19875352
+AIGHH31D0	AIGHH31	9.714285714	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	7	1.89127873
+AIGHH32D0	AIGHH32	7.714285714	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	15	3.26075431
+AIGHH33D0	AIGHH33	9.428571429	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	19	1.25283894
+AIGHH34D0	AIGHH34	9.714285714	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	33	2.25012012
+AIGHH35D0	AIGHH35	8.142857143	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	7	1.17089366
+AIGHH36D0	AIGHH36	7.285714286	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	4	1.35869252
+AIGHH37D0	AIGHH37	7.285714286	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	1	0
+AIGHH42D0	AIGHH42	7.285714286	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	16	1.61423728
+AIGHH43D0	AIGHH43	6.428571429	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	13	0.138678
+AIGHH44D0	AIGHH44	6.428571429	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	7	2.54159277
+AIGHH45D0	AIGHH45	6.571428571	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	11	2.67742992
+AIGHH46D0	AIGHH46	6.428571429	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	17	1.05412351
+AIGHH47D0	AIGHH47	6.428571429	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	13	3.24245753
+AIGHH48D0	AIGHH48	7.285714286	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	10	1.85118877
+AIGHH50D0	AIGHH50	7.285714286	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	17	2.51428332
+AIGHH52D0	AIGHH52	7	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	10	1.21799114
+AIGHH53D0	AIGHH53	6.714285714	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	7	2.379723
+AIGHH56D0	AIGHH56	6.714285714	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	12	2.42347479
+AIGHH57D0	AIGHH57	6.857142857	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	29	0.07234292
+AIGHH58D0	AIGHH58	7.428571429	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	14	1.6058003
+AIGHH59D0	AIGHH59	7	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	5	2.08498846
+AIGHH60D0	AIGHH60	7.428571429	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	12	0.0569538
+AIGHH61D0	AIGHH61	6.857142857	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	14	3.56717943
+AIGHH64D0	AIGHH64	7	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	16	2.12446717
+AIGHH67D0	AIGHH67	6.857142857	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	149	3.98308515
+AIGHH68D0	AIGHH68	7.142857143	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	7	2.61017962
+AIGHH69D0	AIGHH69	6.857142857	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	4	1.67067097
+AIGHH70D0	AIGHH70	7.714285714	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	8	2.73120669
+AIGHH71D0	AIGHH71	7.428571429	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	9	0.66389647
+AIGHH73D0	AIGHH73	6.285714286	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	22	1.57476256
+AIGHH74D0	AIGHH74	7.428571429	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	20	0.02865003
+AIGHH75D0	AIGHH75	7.428571429	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	18	0.9550036
+AIGHH78D0	AIGHH78	13	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	8	2.58981214
+AIGHH79D0	AIGHH79	13	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	15	1.95565645
+AIGHH80D0	AIGHH80	13.42857143	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	5	2.27617882
+AIGHH81D0	AIGHH81	13.42857143	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	14	0.94316333
+AIGHH82D0	AIGHH82	12.14285714	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	17	1.3979879
+AIGHH83D0	AIGHH83	11.71428571	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	18	1.417757
+AIGHH84D0	AIGHH84	11.71428571	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	9	2.46435991
+AIGHH85D0	AIGHH85	11.42857143	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	12	2.7289247
+AIGHH86D0	AIGHH86	11.42857143	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	5	1.98463995
+AIGHH87D0	AIGHH87	12.14285714	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	7	1.20911899
+AIGHH88D0	AIGHH88	12.14285714	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	6	1.78904385
+AIGHH91D0	AIGHH91	7.285714286	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	18	3.52923125
+AIGHH92D0	AIGHH92	7.428571429	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	6	0.06582008
+AIGHH93D0	AIGHH93	10.42857143	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	12	3.08559906
+AIGHH94D0	AIGHH94	10.42857143	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	8	0.01359678
+AIGHH95D0	AIGHH95	10.42857143	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	8	0.07413374
+AIGHH96D0	AIGHH96	9.714285714	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	33	2.56350596
+AIGHH97D0	AIGHH97	9.714285714	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	16	1.36348144
+AIGHH98D0	AIGHH98	9.714285714	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	52	2.33591084
+AIGHH99D0	AIGHH99	10.42857143	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	SeqCoast	HMbBL	Fx	HMb_Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	6	2.18737535
+GBS01d0	GBS01		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	7	1.95700864
+GBS02d0	GBS02		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	6	1.06322401
+GBS03d0	GBS03		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	4	0.04205165
+GBS04d0	GBS04		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	3	0.00618955
+GBS05d0	GBS05		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	7	0.02246965
+GBS06d0	GBS06		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	6	2.22048842
+GBS07d0	GBS07		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	7	2.56359285
+GBS08d0	GBS08		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	8	2.89156581
+GBS09d0	GBS09		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	7	0.05850021
+GBS10d0	GBS10		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	6	1.00729981
+GBS11d0	GBS11		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	5	0.02056805
+GBS12d0	GBS12		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	5	1.88865248
+GBS13d0	GBS13		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	5	1.70695533
+GBS14d0	GBS14		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	9	0.30786275
+GBS15d0	GBS15		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	13	3.52775505
+GBS16d0	GBS16		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	5	0.23433223
+GBS17d0	GBS17		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	5	0.01948529
+GBS18d0	GBS18		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	4	0.01074772
+GBS19d0	GBS19		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	4	0.04436686
+GBS20d0	GBS20		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	1	0
+GBS21d0	GBS21		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	3	0.00248504
+GBS22d0	GBS22		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	3	0.27994754
+GBS23d0	GBS23		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	7	0.03820099
+GBS24d0	GBS24		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	6	0.97078905
+GBS25d0	GBS25		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	3	1.53061899
+GBS26d0	GBS26		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	7	1.95095185
+GBS27d0	GBS27		No	No	No	0	HMb	BL	True Sample	HUVAMI2	HUVAMI2_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	7	2.46171463
+M14	M14		No	No	No	0	HMb	BL	True Sample	HUVAMI1	HUVAMI1_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	2	0.01854775
+M15	M15		No	No	No	0	HMb	BL	True Sample	HUVAMI1	HUVAMI1_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	3	0.58188868
+M16	M16		No	No	No	0	HMb	BL	True Sample	HUVAMI1	HUVAMI1_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	1	0
+M17	M17		No	No	No	0	HMb	BL	True Sample	HUVAMI1	HUVAMI1_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	3	0.65800273
+M18	M18		No	No	No	0	HMb	BL	True Sample	HUVAMI1	HUVAMI1_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	6	1.61629099
+M19	M19		No	No	No	0	HMb	BL	True Sample	HUVAMI1	HUVAMI1_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	5	2.29248125
+M20	M20		No	No	No	0	HMb	BL	True Sample	HUVAMI1	HUVAMI1_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	4	0.37409623
+M21	M21		No	No	No	0	HMb	BL	True Sample	HUVAMI1	HUVAMI1_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	4	1.92202314
+M22	M22		No	No	No	0	HMb	BL	True Sample	HUVAMI1	HUVAMI1_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	2	0.48546076
+M23	M23		No	No	No	0	HMb	BL	True Sample	HUVAMI1	HUVAMI1_BL	HMbBL	Fa	HMb_Fa	HMb_FxBL	vaginal	anaerobic	Early_HMb	Yes	Yes	Yes	No	5	1.19682385
+Agedexp201	Agedexp201	16.71428571	No	No	No	50	HMb	Young	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxYoung	vaginal	anaerobic	NA	No	Yes	No	No	12	2.67507237
+Agedexp202	Agedexp202	16.71428571	No	No	No	50	HMb	Young	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxYoung	vaginal	anaerobic	NA	No	Yes	No	No	15	2.05687416
+Agedexp203	Agedexp203	12.42857143	No	No	No	50	HMb	Young	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxYoung	vaginal	anaerobic	NA	No	Yes	No	No	6	1.69758617
+Agedexp204	Agedexp204	16.71428571	No	No	No	50	HMb	Young	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxYoung	vaginal	anaerobic	NA	No	Yes	No	No	7	2.19040792
+Agedexp317	Agedexp317	12.57142857	No	No	No	50	HMb	Young	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxYoung	vaginal	anaerobic	NA	No	Yes	No	No	6	0.00395097
+Agedexp318	Agedexp318	12.57142857	No	No	No	50	HMb	Young	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxYoung	vaginal	anaerobic	NA	No	Yes	No	No	10	2.24848799
+Agedexp319	Agedexp319	18.57142857	No	No	No	50	HMb	Young	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxYoung	vaginal	anaerobic	NA	No	Yes	No	No	10	0.32106966
+Agedexp320	Agedexp320	18	No	No	No	50	HMb	Young	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxYoung	vaginal	anaerobic	NA	No	Yes	No	No	13	1.67237234
+Agedexp425	Agedexp425	11.14285714	No	No	No	50	HMb	Young	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxYoung	vaginal	anaerobic	NA	No	Yes	No	No	10	2.57763965
+Agedexp426	Agedexp426	11.14285714	No	No	No	50	HMb	Young	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxYoung	vaginal	anaerobic	NA	No	Yes	No	No	10	2.8673114
+Agedexp430	Agedexp430	7	No	No	No	50	HMb	Young	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxYoung	vaginal	anaerobic	NA	No	Yes	No	No	5	1.01586757
+Agedexp431	Agedexp431	6.142857143	No	No	No	50	HMb	Young	True Sample	SeqCoast	SeqCoast	HMbAged	Fx	HMb_Fx	HMb_FxYoung	vaginal	anaerobic	NA	No	Yes	No	No	8	2.15721937
+inoculum	inoculum		Yes	No	No	-1	HVM	Inoculum	True Sample	CMMR_HVM	CMMR_HVML_w7	HVMInoculum	F-1	HVM_F-1	HVM_F-1Inoculum	vaginal	anaerobic	HVM_inoculum	Yes	No	No	No	57	3.29162594
+InoculumIncubator	Inoculum		Yes	No	No	0	HVM	Inoculum	True Sample	CMMR_HVM	CMMR_HVML_w7	HVMInoculum	F-1	HVM_F-1	HVM_F-1Inoculum	vaginal	anaerobic	HVM_inoculum	Yes	No	No	No	57	3.36214583
+HVMv002w11	HVM002	6.857142857	Yes	No	Yes	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	F0	HVM_F0	HVM_F0_Week11	vaginal	anaerobic	HVMw11	Yes	Yes	Yes	No	8	1.37760579
+HVMv003w11	HVM003	6.857142857	Yes	No	Yes	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	F0	HVM_F0	HVM_F0_Week11	vaginal	anaerobic	HVMw11	Yes	Yes	Yes	No	6	1.51483136
+HVMv004w11	HVM004	6.857142857	Yes	No	Yes	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	F0	HVM_F0	HVM_F0_Week11	vaginal	anaerobic	HVMw11	Yes	Yes	Yes	No	13	1.75592853
+HVMv005w11	HVM005	6.857142857	Yes	No	Yes	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	F0	HVM_F0	HVM_F0_Week11	vaginal	anaerobic	HVMw11	Yes	Yes	Yes	No	13	1.54375551
+HVMv006w11	HVM006	6.857142857	Yes	No	Yes	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	F0	HVM_F0	HVM_F0_Week11	vaginal	anaerobic	HVMw11	Yes	Yes	Yes	No	12	1.91318527
+HVMv007w11	HVM007	6.857142857	Yes	No	Yes	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	F0	HVM_F0	HVM_F0_Week11	vaginal	anaerobic	HVMw11	Yes	Yes	Yes	No	12	1.29226481
+HVMv009w11	HVM009	6.857142857	Yes	No	Yes	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	F0	HVM_F0	HVM_F0_Week11	vaginal	anaerobic	HVMw11	Yes	Yes	Yes	No	6	0.83349898
+HVMv010w11	HVM010	6.857142857	Yes	No	Yes	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	F0	HVM_F0	HVM_F0_Week11	vaginal	anaerobic	HVMw11	Yes	Yes	Yes	No	20	1.89656302
+HVM1	HVM1	NA	No	No	No	50	HVM	Aged	True Sample	SeqCoast	SeqCoast	HVMAged	F0	HVM_F0	HVM_F0Aged	vaginal	anaerobic	NA	No	Yes	No	No	2	0.69963806
+HVM10YEAR	HVM10	NA	No	No	No	50	HVM	Aged	True Sample	SeqCoast	SeqCoast	HVMAged	F0	HVM_F0	HVM_F0Aged	vaginal	anaerobic	NA	No	Yes	No	No	15	2.88451596
+HVM2	HVM2	NA	No	No	No	50	HVM	Aged	True Sample	SeqCoast	SeqCoast	HVMAged	F0	HVM_F0	HVM_F0Aged	vaginal	anaerobic	NA	No	Yes	No	No	16	3.0994032
+HVM3YEAR	HVM3	NA	No	No	No	50	HVM	Aged	True Sample	SeqCoast	SeqCoast	HVMAged	F0	HVM_F0	HVM_F0Aged	vaginal	anaerobic	NA	No	Yes	No	No	6	1.87913876
+HVM4YEAR	HVM4	NA	No	No	No	50	HVM	Aged	True Sample	SeqCoast	SeqCoast	HVMAged	F0	HVM_F0	HVM_F0Aged	vaginal	anaerobic	NA	No	Yes	No	No	12	3.33252669
+HVM5YEAR	HVM5	NA	No	No	No	50	HVM	Aged	True Sample	SeqCoast	SeqCoast	HVMAged	F0	HVM_F0	HVM_F0Aged	vaginal	anaerobic	NA	No	Yes	No	No	8	2.3827457
+HVM6YEAR	HVM6	NA	No	No	No	50	HVM	Aged	True Sample	SeqCoast	SeqCoast	HVMAged	F0	HVM_F0	HVM_F0Aged	vaginal	anaerobic	NA	No	Yes	No	No	4	0.94109823
+HVM7YEAR	HVM7	NA	No	No	No	50	HVM	Aged	True Sample	SeqCoast	SeqCoast	HVMAged	F0	HVM_F0	HVM_F0Aged	vaginal	anaerobic	NA	No	Yes	No	No	12	3.18907794
+HVM9	HVM9	NA	No	No	No	50	HVM	Aged	True Sample	SeqCoast	SeqCoast	HVMAged	F0	HVM_F0	HVM_F0Aged	vaginal	anaerobic	NA	No	Yes	No	No	7	2.30322502
+HVMf001w11	HVM001	6.857142857	No_fecal	No	Yes	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	F0	HVM_F0	HVM_F0Week11	fecal	anaerobic	NA	No	No	No	No	24	2.9701836
+HVMf002w11	HVM002	6.857142857	No_fecal	No	Yes	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	F0	HVM_F0	HVM_F0Week11	fecal	anaerobic	NA	No	No	No	No	21	3.05477577
+HVMf003w11	HVM003	6.857142857	No_fecal	No	Yes	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	F0	HVM_F0	HVM_F0Week11	fecal	anaerobic	NA	No	No	No	No	25	3.37287855
+HVMf004w11	HVM004	6.857142857	No_fecal	No	Yes	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	F0	HVM_F0	HVM_F0Week11	fecal	anaerobic	NA	No	No	No	No	21	2.84520168
+HVMf005w11	HVM005	6.285714286	No_fecal	No	Yes	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	F0	HVM_F0	HVM_F0Week11	fecal	anaerobic	NA	No	No	No	No	21	2.84227056
+HVMf006w11	HVM006	6.857142857	No_fecal	No	Yes	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	F0	HVM_F0	HVM_F0Week11	fecal	anaerobic	NA	No	No	No	No	23	3.15079711
+HVMf007w11	HVM007	6.857142857	No_fecal	No	Yes	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	F0	HVM_F0	HVM_F0Week11	fecal	anaerobic	NA	No	No	No	No	23	3.05469386
+HVMf009w11	HVM009	6.857142857	No_fecal	No	Yes	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	F0	HVM_F0	HVM_F0Week11	fecal	anaerobic	NA	No	No	No	No	23	2.92128534
+HVMf010w11	HVM010	7	No_fecal	No	Yes	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	F0	HVM_F0	HVM_F0Week11	fecal	anaerobic	NA	No	No	No	No	18	2.19995844
+HVMf012w11	HVM012		No_fecal	No	No	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	F0	HVM_F0	HVM_F0Week11	fecal	anaerobic	NA	No	No	No	No	24	3.19301147
+HVMf013w11	HVM013		No_fecal	No	No	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	F0	HVM_F0	HVM_F0Week11	fecal	anaerobic	NA	No	No	No	No	24	3.20675894
+HVMf014w11	HVM014		No_fecal	No	No	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	F0	HVM_F0	HVM_F0Week11	fecal	anaerobic	NA	No	No	No	No	22	3.16530864
+HVMf015w11	HVM015		No_fecal	No	No	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	F0	HVM_F0	HVM_F0Week11	fecal	anaerobic	NA	No	No	No	No	25	3.42231659
+HVMf016w11	HVM016		No_fecal	No	No	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	F0	HVM_F0	HVM_F0Week11	fecal	anaerobic	NA	No	No	No	No	24	3.10510283
+HVMf018w11	HVM018		No_fecal	No	No	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	F0	HVM_F0	HVM_F0Week11	fecal	anaerobic	NA	No	No	No	No	23	3.27365101
+HVMf019w11	HVM019		No_fecal	No	No	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	F0	HVM_F0	HVM_F0Week11	fecal	anaerobic	NA	No	No	No	No	24	3.21296886
+HVMv001w11	HVM001	6.857142857	Yes	No	Yes	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	F0	HVM_F0	HVM_F0Week11	vaginal	anaerobic	HVMw11	Yes	Yes	Yes	No	8	1.42124118
+HVMf001w2	HVM001	6.857142857	No_fecal	No	Yes	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	fecal	anaerobic	NA	No	No	No	No	19	3.02406105
+HVMf002w2	HVM002	6.857142857	No_fecal	No	Yes	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	fecal	anaerobic	NA	No	No	No	No	19	3.21557707
+HVMf003w2	HVM003	6.857142857	No_fecal	No	Yes	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	fecal	anaerobic	NA	No	No	No	No	19	3.2437419
+HVMf004w2	HVM004	6.857142857	No_fecal	No	Yes	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	fecal	anaerobic	NA	No	No	No	No	18	3.11175726
+HVMf005w2	HVM005	6.285714286	No_fecal	No	Yes	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	fecal	anaerobic	NA	No	No	No	No	17	2.77894405
+HVMf006w2	HVM006	6.857142857	No_fecal	No	Yes	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	fecal	anaerobic	NA	No	No	No	No	20	2.26332813
+HVMf007w2	HVM007	6.857142857	No_fecal	No	Yes	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	fecal	anaerobic	NA	No	No	No	No	18	2.38150025
+HVMf008w2	HVM008		No_fecal	No	Yes	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	fecal	anaerobic	NA	No	No	No	No	19	2.45330075
+HVMf009w2	HVM009	6.857142857	No_fecal	No	Yes	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	fecal	anaerobic	NA	No	No	No	No	21	2.30217765
+HVMf010w2	HVM010	7	No_fecal	No	Yes	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	fecal	anaerobic	NA	No	No	No	No	19	2.24558471
+HVMf011w2	HVM011		No	No	No	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	fecal	anaerobic	NA	No	No	No	No	17	3.18681617
+HVMf012w2	HVM012		No_fecal	No	No	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	fecal	anaerobic	NA	No	No	No	No	19	3.27243341
+HVMf013w2	HVM013		No_fecal	No	No	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	fecal	anaerobic	NA	No	No	No	No	19	3.29016405
+HVMf014w2	HVM014		No_fecal	No	No	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	fecal	anaerobic	NA	No	No	No	No	16	2.68148256
+HVMf015w2	HVM015		No_fecal	No	No	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	fecal	anaerobic	NA	No	No	No	No	16	2.86955902
+HVMf016w2	HVM016		No_fecal	No	No	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	fecal	anaerobic	NA	No	No	No	No	14	2.90242763
+HVMf018w2	HVM018		No_fecal	No	No	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	fecal	anaerobic	NA	No	No	No	No	17	3.32339571
+HVMf019w2	HVM019		No_fecal	No	No	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	fecal	anaerobic	NA	No	No	No	No	16	3.32228886
+HVMv001w2	HVM001	6.857142857	Yes	No	Yes	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	vaginal	anaerobic	NA	No	No	Yes	No	15	0.51123165
+HVMv002w2	HVM002	6.857142857	Yes	No	Yes	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	vaginal	anaerobic	NA	No	No	Yes	No	14	0.9670805
+HVMv003w2	HVM003	6.857142857	Yes	No	Yes	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	vaginal	anaerobic	NA	No	No	Yes	No	16	0.34293405
+HVMv004w2	HVM004	6.857142857	Yes	No	Yes	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	vaginal	anaerobic	NA	No	No	Yes	No	17	0.49397934
+HVMv005w2	HVM005	6.285714286	Yes	No	Yes	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	vaginal	anaerobic	NA	No	No	Yes	No	8	0.26862367
+HVMv006w2	HVM006	6.857142857	Yes	No	Yes	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	vaginal	anaerobic	NA	No	No	Yes	No	17	2.09643693
+HVMv007w2	HVM007	6.857142857	Yes	No	Yes	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	vaginal	anaerobic	NA	No	No	Yes	No	15	2.85085077
+HVMv008w2	HVM008		Yes	No	Yes	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	vaginal	anaerobic	NA	No	No	Yes	No	23	2.33157616
+HVMv009w2	HVM009	6.857142857	Yes	No	Yes	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	vaginal	anaerobic	NA	No	No	Yes	No	17	2.40712794
+HVMv010w2	HVM010	7	Yes	No	Yes	2	HVM	Week2	True Sample	CMMR_HVML_w2	CMMR_HVML_w2	HVMWeek2	F0	HVM_F0	HVM_F0Week2	vaginal	anaerobic	NA	No	No	Yes	No	15	1.50462456
+HMf003w7	HVM003	6.857142857	No_fecal	No	Yes	7	HVM	Week7	True Sample	CMMR_HVML_w7	CMMR_HVML_w7	HVMWeek7	F0	HVM_F0	HVM_F0Week7	fecal	anaerobic	NA	No	No	No	No	21	2.97540402
+HVMf001w7	HVM001	6.857142857	No_fecal	No	Yes	7	HVM	Week7	True Sample	CMMR_HVML_w8	CMMR_HVML_w7	HVMWeek7	F0	HVM_F0	HVM_F0Week7	fecal	anaerobic	NA	No	No	No	No	22	2.88871981
+HVMf002w7	HVM002	6.857142857	No_fecal	No	Yes	7	HVM	Week7	True Sample	CMMR_HVML_w9	CMMR_HVML_w7	HVMWeek7	F0	HVM_F0	HVM_F0Week7	fecal	anaerobic	NA	No	No	No	No	24	2.81767106
+HVMf004w7	HVM004	6.857142857	No_fecal	No	Yes	7	HVM	Week7	True Sample	CMMR_HVML_w10	CMMR_HVML_w7	HVMWeek7	F0	HVM_F0	HVM_F0Week7	fecal	anaerobic	NA	No	No	No	No	23	3.04116462
+HVMf005w7	HVM005	6.285714286	No_fecal	No	Yes	7	HVM	Week7	True Sample	CMMR_HVML_w11	CMMR_HVML_w7	HVMWeek7	F0	HVM_F0	HVM_F0Week7	fecal	anaerobic	NA	No	No	No	No	20	2.9800424
+HVMf006w7	HVM006	6.857142857	No_fecal	No	Yes	7	HVM	Week7	True Sample	CMMR_HVML_w12	CMMR_HVML_w7	HVMWeek7	F0	HVM_F0	HVM_F0Week7	fecal	anaerobic	NA	No	No	No	No	21	2.84755389
+HVMf007w7	HVM007	6.857142857	No_fecal	No	Yes	7	HVM	Week7	True Sample	CMMR_HVML_w13	CMMR_HVML_w7	HVMWeek7	F0	HVM_F0	HVM_F0Week7	fecal	anaerobic	NA	No	No	No	No	20	2.93122562
+HVMf009w7	HVM009		No_fecal	No	Yes	7	HVM	Week7	True Sample	CMMR_HVML_w14	CMMR_HVML_w7	HVMWeek7	F0	HVM_F0	HVM_F0Week7	fecal	anaerobic	NA	No	No	No	No	22	2.81142441
+HVMf010w7	HVM010	6.857142857	No_fecal	No	Yes	7	HVM	Week7	True Sample	CMMR_HVML_w15	CMMR_HVML_w7	HVMWeek7	F0	HVM_F0	HVM_F0Week7	fecal	anaerobic	NA	No	No	No	No	19	3.11558148
+HVMf012w7	HVM012	7	No_fecal	No	No	7	HVM	Week7	True Sample	CMMR_HVML_w16	CMMR_HVML_w7	HVMWeek7	F0	HVM_F0	HVM_F0Week7	fecal	anaerobic	NA	No	No	No	No	23	2.98892693
+HVMf013w7	HVM013		No_fecal	No	No	7	HVM	Week7	True Sample	CMMR_HVML_w17	CMMR_HVML_w7	HVMWeek7	F0	HVM_F0	HVM_F0Week7	fecal	anaerobic	NA	No	No	No	No	23	3.24646157
+HVMf014w7	HVM014		No_fecal	No	No	7	HVM	Week7	True Sample	CMMR_HVML_w18	CMMR_HVML_w7	HVMWeek7	F0	HVM_F0	HVM_F0Week7	fecal	anaerobic	NA	No	No	No	No	20	2.88670267
+HVMf015w7	HVM015		No_fecal	No	No	7	HVM	Week7	True Sample	CMMR_HVML_w19	CMMR_HVML_w7	HVMWeek7	F0	HVM_F0	HVM_F0Week7	fecal	anaerobic	NA	No	No	No	No	26	2.97623588
+HVMf016w7	HVM016		No_fecal	No	No	7	HVM	Week7	True Sample	CMMR_HVML_w20	CMMR_HVML_w7	HVMWeek7	F0	HVM_F0	HVM_F0Week7	fecal	anaerobic	NA	No	No	No	No	24	3.11182602
+HVMf018w7	HVM018		No_fecal	No	No	7	HVM	Week7	True Sample	CMMR_HVML_w21	CMMR_HVML_w7	HVMWeek7	F0	HVM_F0	HVM_F0Week7	fecal	anaerobic	NA	No	No	No	No	21	3.1869245
+HVMf019w7	HVM019		No_fecal	No	No	7	HVM	Week7	True Sample	CMMR_HVML_w22	CMMR_HVML_w7	HVMWeek7	F0	HVM_F0	HVM_F0Week7	fecal	anaerobic	NA	No	No	No	No	20	3.12995643
+HVMv001w7	HVM001	6.857142857	Yes	No	Yes	7	HVM	Week7	True Sample	CMMR_HVML_w24	CMMR_HVML_w7	HVMWeek7	F0	HVM_F0	HVM_F0Week7	vaginal	anaerobic	NA	No	No	Yes	No	5	0.29853656
+HVMv002w7	HVM002	6.857142857	Yes	No	Yes	7	HVM	Week7	True Sample	CMMR_HVML_w25	CMMR_HVML_w7	HVMWeek7	F0	HVM_F0	HVM_F0Week7	vaginal	anaerobic	NA	No	No	Yes	No	14	0.74861676
+HVMv003w7	HVM003	6.857142857	Yes	No	Yes	7	HVM	Week7	True Sample	CMMR_HVML_w26	CMMR_HVML_w7	HVMWeek7	F0	HVM_F0	HVM_F0Week7	vaginal	anaerobic	NA	No	No	Yes	No	14	0.67322812
+HVMv004w7	HVM004	6.857142857	Yes	No	Yes	7	HVM	Week7	True Sample	CMMR_HVML_w27	CMMR_HVML_w7	HVMWeek7	F0	HVM_F0	HVM_F0Week7	vaginal	anaerobic	NA	No	No	Yes	No	14	0.07095658
+HVMv005w7	HVM005	6.285714286	Yes	No	Yes	7	HVM	Week7	True Sample	CMMR_HVML_w28	CMMR_HVML_w7	HVMWeek7	F0	HVM_F0	HVM_F0Week7	vaginal	anaerobic	NA	No	No	Yes	No	22	0.34516621
+HVMv006w7	HVM006	6.857142857	Yes	No	Yes	7	HVM	Week7	True Sample	CMMR_HVML_w29	CMMR_HVML_w7	HVMWeek7	F0	HVM_F0	HVM_F0Week7	vaginal	anaerobic	NA	No	No	Yes	No	4	0.10873266
+HVMv009w7	HVM009		Yes	No	Yes	7	HVM	Week7	True Sample	CMMR_HVML_w31	CMMR_HVML_w7	HVMWeek7	F0	HVM_F0	HVM_F0Week7	vaginal	anaerobic	NA	No	No	Yes	No	6	0.07765876
+HVMv010w7	HVM010	6.857142857	Yes	No	Yes	7	HVM	Week7	True Sample	CMMR_HVML_w32	CMMR_HVML_w7	HVMWeek7	F0	HVM_F0	HVM_F0Week7	vaginal	anaerobic	NA	No	No	Yes	No	14	0.08947122
+fBIP005VS	fBIP005		No	No	No	0	HVM	BL	True Sample	CMMR_HVM	CMMR_fBIP	HVMBL	F1	HVMBL_F1	HVM_F1BL	vaginal	anaerobic	NA	No	No	Yes	No	23	3.12639211
+fBIP006VS	fBIP006		No	No	No	0	HVM	BL	True Sample	CMMR_HVM	CMMR_fBIP	HVMBL	F1	HVMBL_F1	HVM_F1BL	vaginal	anaerobic	NA	No	No	Yes	No	10	2.77563428
+fBIP007VS	fBIP007		No	No	No	0	HVM	BL	True Sample	CMMR_HVM	CMMR_fBIP	HVMBL	F1	HVMBL_F1	HVM_F1BL	vaginal	anaerobic	NA	No	No	Yes	No	11	0.68071945
+fBIP008VS	fBIP008		No	No	No	0	HVM	BL	True Sample	CMMR_HVM	CMMR_fBIP	HVMBL	F1	HVMBL_F1	HVM_F1BL	vaginal	anaerobic	NA	No	No	Yes	No	11	1.09308079
+fBIP009VS	fBIP009		No	No	No	0	HVM	BL	True Sample	CMMR_HVM	CMMR_fBIP	HVMBL	F1	HVMBL_F1	HVM_F1BL	vaginal	anaerobic	NA	No	No	Yes	No	17	1.0568071
+fBIP016VS	fBIP016		No	No	No	0	HVM	BL	True Sample	CMMR_HVM	CMMR_fBIP	HVMBL	F1	HVMBL_F1	HVM_F1BL	vaginal	anaerobic	NA	No	No	Yes	No	15	3.564782
+fBIP017VS	fBIP017		No	No	No	0	HVM	BL	True Sample	CMMR_HVM	CMMR_fBIP	HVMBL	F1	HVMBL_F1	HVM_F1BL	vaginal	anaerobic	NA	No	No	Yes	No	18	2.39117503
+fBIP018VS	fBIP018		No	No	No	0	HVM	BL	True Sample	CMMR_HVM	CMMR_fBIP	HVMBL	F1	HVMBL_F1	HVM_F1BL	vaginal	anaerobic	NA	No	No	Yes	No	16	0.88956431
+fBIP019VS	fBIP019		No	No	No	0	HVM	BL	True Sample	CMMR_HVM	CMMR_fBIP	HVMBL	F1	HVMBL_F1	HVM_F1BL	vaginal	anaerobic	NA	No	No	Yes	No	14	3.59435951
+fBIP020VS	fBIP020		No	No	No	0	HVM	BL	True Sample	CMMR_HVM	CMMR_fBIP	HVMBL	F1	HVMBL_F1	HVM_F1BL	vaginal	anaerobic	NA	No	No	Yes	No	6	2.3182138
+fBIP021VS	fBIP021		No	No	No	0	HVM	BL	True Sample	CMMR_HVM	CMMR_fBIP	HVMBL	F1	HVMBL_F1	HVM_F1BL	vaginal	anaerobic	NA	No	No	Yes	No	10	0.86324666
+fBIP027VS	fBIP027		No	No	No	0	HVM	BL	True Sample	CMMR_HVM	CMMR_fBIP	HVMBL	F1	HVMBL_F1	HVM_F1BL	vaginal	anaerobic	NA	No	No	Yes	No	17	1.03955612
+fBIP028VS	fBIP028		No	No	No	0	HVM	BL	True Sample	CMMR_HVM	CMMR_fBIP	HVMBL	F1	HVMBL_F1	HVM_F1BL	vaginal	anaerobic	NA	No	No	Yes	No	15	0.10549268
+fBIP029VS	fBIP029		No	No	No	0	HVM	BL	True Sample	CMMR_HVM	CMMR_fBIP	HVMBL	F1	HVMBL_F1	HVM_F1BL	vaginal	anaerobic	NA	No	No	Yes	No	15	0.45195639
+fBIP030VS	fBIP030		No	No	No	0	HVM	BL	True Sample	CMMR_HVM	CMMR_fBIP	HVMBL	F1	HVMBL_F1	HVM_F1BL	vaginal	anaerobic	NA	No	No	Yes	No	13	0.25126402
+fBIP031VS	fBIP031		No	No	No	0	HVM	BL	True Sample	CMMR_HVM	CMMR_fBIP	HVMBL	F1	HVMBL_F1	HVM_F1BL	vaginal	anaerobic	NA	No	No	Yes	No	10	3.16256052
+fBIP032VS	fBIP032		No	No	No	0	HVM	BL	True Sample	CMMR_HVM	CMMR_fBIP	HVMBL	F1	HVMBL_F1	HVM_F1BL	vaginal	anaerobic	NA	No	No	Yes	No	9	0.96496583
+fBIP033VS	fBIP033		No	No	No	0	HVM	BL	True Sample	CMMR_HVM	CMMR_fBIP	HVMBL	F1	HVMBL_F1	HVM_F1BL	vaginal	anaerobic	NA	No	No	Yes	No	20	2.36151412
+fBIP034VS	fBIP034		No	No	No	0	HVM	BL	True Sample	CMMR_HVM	CMMR_fBIP	HVMBL	F1	HVMBL_F1	HVM_F1BL	vaginal	anaerobic	NA	No	No	Yes	No	18	3.60997345
+13GBSd0	13GBS		Yes	Yes	No	0	HVM	BL	True Sample	CMMR_HVM	CMMR_HVM	HVMBL	F1	HVM_F1	HVM_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	6	0.04256185
+14GBSd0	14GBS		Yes	Yes	No	0	HVM	BL	True Sample	CMMR_HVM	CMMR_HVM	HVMBL	F1	HVM_F1	HVM_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	4	1.45166076
+15GBSd0	15GBS		Yes	Yes	No	0	HVM	BL	True Sample	CMMR_HVM	CMMR_HVM	HVMBL	F1	HVM_F1	HVM_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	19	2.94229622
+16GBSd0	16GBS		Yes	Yes	No	0	HVM	BL	True Sample	CMMR_HVM	CMMR_HVM	HVMBL	F1	HVM_F1	HVM_FxBL	vaginal	anaerobic	NA	No	No	Yes	No	8	0.97241795
+13GBSd1	13GBS		Yes	Yes	No	1	HVM	D1	True Sample	CMMR_HVM	CMMR_HVM	HMbD1	F1	HVM_F1	HVM_FxD1	vaginal	anaerobic	NA	No	No	No	No	6	0.9060177
+14GBSd1	14GBS		Yes	Yes	No	1	HVM	D1	True Sample	CMMR_HVM	CMMR_HVM	HMbD1	F1	HVM_F1	HVM_FxD1	vaginal	anaerobic	NA	No	No	No	No	5	0.99147062
+15GBSd1	15GBS		Yes	Yes	No	1	HVM	D1	True Sample	CMMR_HVM	CMMR_HVM	HMbD1	F1	HVM_F1	HVM_FxD1	vaginal	anaerobic	NA	No	No	No	No	6	0.01845565
+16GBSd1	16GBS		Yes	Yes	No	1	HVM	D1	True Sample	CMMR_HVM	CMMR_HVM	HMbD1	F1	HVM_F1	HVM_FxD1	vaginal	anaerobic	NA	No	No	No	No	8	1.09219031
+13GBSd3	13GBS		Yes	Yes	No	3	HVM	D3	True Sample	CMMR_HVM	CMMR_HVM	HMbD3	F1	HVM_F1	HVM_FxD3	vaginal	anaerobic	NA	No	No	No	No	3	1.17303067
+14GBSd3	14GBS		Yes	Yes	No	3	HVM	D3	True Sample	CMMR_HVM	CMMR_HVM	HMbD3	F1	HVM_F1	HVM_FxD3	vaginal	anaerobic	NA	No	No	No	No	10	0.43944269
+15GBSd3	15GBS		Yes	Yes	No	3	HVM	D3	True Sample	CMMR_HVM	CMMR_HVM	HMbD3	F1	HVM_F1	HVM_FxD3	vaginal	anaerobic	NA	No	No	No	No	7	0.25297576
+16GBSd3	16GBS		Yes	Yes	No	3	HVM	D3	True Sample	CMMR_HVM	CMMR_HVM	HMbD3	F1	HVM_F1	HVM_FxD3	vaginal	anaerobic	NA	No	No	No	No	7	0.4581317
+HVMv001w11WASHaerobic	HVM001	NA	No	No	No	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	WASH	HVM_WASH	HVM_WASH_Week11	vaginal_wash	aerobic	NA	No	No	No	No	8	0.05453029
+HVMv001w11WASHanaerobic	HVM001	NA	No	No	No	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	WASH	HVM_WASH	HVM_WASH_Week11	vaginal_wash	anaerobic	NA	No	No	No	No	8	0.94609374
+HVMv002w11WASHaerobic	HVM002	NA	No	No	No	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	WASH	HVM_WASH	HVM_WASH_Week11	vaginal_wash	aerobic	NA	No	No	No	No	4	0.95657265
+HVMv002w11WASHanaerobic	HVM002	NA	No	No	No	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	WASH	HVM_WASH	HVM_WASH_Week11	vaginal_wash	anaerobic	NA	No	No	No	No	3	1.04046893
+HVMv003w11WASHaerobic	HVM003	NA	No	No	No	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	WASH	HVM_WASH	HVM_WASH_Week11	vaginal_wash	aerobic	NA	No	No	No	No	3	1.00111868
+HVMv003w11WASHanaerobic	HVM003	NA	No	No	No	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	WASH	HVM_WASH	HVM_WASH_Week11	vaginal_wash	anaerobic	NA	No	No	No	No	3	0.98166469
+HVMv004w11WASHaerobic	HVM004	NA	No	No	No	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	WASH	HVM_WASH	HVM_WASH_Week11	vaginal_wash	aerobic	NA	No	No	No	No	3	0.92799949
+HVMv004w11WASHanaerobic	HVM004	NA	No	No	No	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	WASH	HVM_WASH	HVM_WASH_Week11	vaginal_wash	anaerobic	NA	No	No	No	No	6	1.15988335
+HVMv005w11WASHaerobic	HVM005	NA	No	No	No	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	WASH	HVM_WASH	HVM_WASH_Week11	vaginal_wash	aerobic	NA	No	No	No	No	5	0.3141523
+HVMv005w11WASHanaerobic	HVM005	NA	No	No	No	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	WASH	HVM_WASH	HVM_WASH_Week11	vaginal_wash	anaerobic	NA	No	No	No	No	4	0.97563092
+HVMv006w11WASHaerobic	HVM006	NA	No	No	No	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	WASH	HVM_WASH	HVM_WASH_Week11	vaginal_wash	aerobic	NA	No	No	No	No	5	1.6016078
+HVMv006w11WASHanaerobic	HVM006	NA	No	No	No	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	WASH	HVM_WASH	HVM_WASH_Week11	vaginal_wash	anaerobic	NA	No	No	No	No	10	2.55574559
+HVMv007w11WASHaerobic	HVM007	NA	No	No	No	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	WASH	HVM_WASH	HVM_WASH_Week11	vaginal_wash	aerobic	NA	No	No	No	No	3	1.03752095
+HVMv007w11WASHanaerobic	HVM007	NA	No	No	No	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	WASH	HVM_WASH	HVM_WASH_Week11	vaginal_wash	anaerobic	NA	No	No	No	No	4	1.03865014
+HVMv009w11WASHaerobic	HVM009	NA	No	No	No	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	WASH	HVM_WASH	HVM_WASH_Week11	vaginal_wash	aerobic	NA	No	No	No	No	4	0.93526777
+HVMv009w11WASHanaerobic	HVM009	NA	No	No	No	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	WASH	HVM_WASH	HVM_WASH_Week11	vaginal_wash	anaerobic	NA	No	No	No	No	6	1.35451364
+HVMv010w11WASHaerobic	HVM010	NA	No	No	No	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	WASH	HVM_WASH	HVM_WASH_Week11	vaginal_wash	aerobic	NA	No	No	No	No	4	0.92268865
+HVMv010w11WASHanaerobic	HVM010	NA	No	No	No	11	HVM	Week11	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek11	WASH	HVM_WASH	HVM_WASH_Week11	vaginal_wash	anaerobic	NA	No	No	No	No	7	0.42494777
+HVMvPooledAerobicw2	HVMPooledAerobicw2		No	No	No	2	HVM	Week2	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek2	WASH	HVM_WASH	HVM_WASH_Week2	vaginal_wash	aerobic	NA	No	No	No	No	4	0.88819672
+HVMvPooledAnaerobicw2	HVMPooledAnaerobicw2		No	No	No	2	HVM	Week2	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek2	WASH	HVM_WASH	HVM_WASH_Week2	vaginal_wash	anaerobic	NA	No	No	No	No	6	1.26713865
+HVMv001w7WASHaerobic	HVM001	NA	No	No	No	7	HVM	Week7	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek7	WASH	HVM_WASH	HVM_WASH_Week7	vaginal_wash	aerobic	NA	No	No	No	No	2	0.00750203
+HVMv001w7WASHanaerobic	HVM001	NA	No	No	No	7	HVM	Week7	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek7	WASH	HVM_WASH	HVM_WASH_Week7	vaginal_wash	anaerobic	NA	No	No	No	No	3	0.24684945
+HVMv002w7WASHaerobic	HVM002	NA	No	No	No	7	HVM	Week7	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek7	WASH	HVM_WASH	HVM_WASH_Week7	vaginal_wash	aerobic	NA	No	No	No	No	3	0.99199487
+HVMv002w7WASHanaerobic	HVM002	NA	No	No	No	7	HVM	Week7	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek7	WASH	HVM_WASH	HVM_WASH_Week7	vaginal_wash	anaerobic	NA	No	No	No	No	3	0.97693471
+HVMv003w7WASHaerobic	HVM003	NA	No	No	No	7	HVM	Week7	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek7	WASH	HVM_WASH	HVM_WASH_Week7	vaginal_wash	aerobic	NA	No	No	No	No	3	0.81994207
+HVMv003w7WASHanaerobic	HVM003	NA	No	No	No	7	HVM	Week7	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek7	WASH	HVM_WASH	HVM_WASH_Week7	vaginal_wash	anaerobic	NA	No	No	No	No	4	0.97981916
+HVMv004w7WASHaerobic	HVM004	NA	No	No	No	7	HVM	Week7	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek7	WASH	HVM_WASH	HVM_WASH_Week7	vaginal_wash	aerobic	NA	No	No	No	No	2	0.91441051
+HVMv004w7WASHanaerobic	HVM004	NA	No	No	No	7	HVM	Week7	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek7	WASH	HVM_WASH	HVM_WASH_Week7	vaginal_wash	anaerobic	NA	No	No	No	No	4	1.06975867
+HVMv005w7WASHaerobic	HVM005	NA	No	No	No	7	HVM	Week7	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek7	WASH	HVM_WASH	HVM_WASH_Week7	vaginal_wash	aerobic	NA	No	No	No	No	4	0.59513681
+HVMv005w7WASHanaerobic	HVM005	NA	No	No	No	7	HVM	Week7	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek7	WASH	HVM_WASH	HVM_WASH_Week7	vaginal_wash	anaerobic	NA	No	No	No	No	3	0.96161865
+HVMv006w7WASHaerobic	HVM006	NA	No	No	No	7	HVM	Week7	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek7	WASH	HVM_WASH	HVM_WASH_Week7	vaginal_wash	aerobic	NA	No	No	No	No	2	0.00106974
+HVMv006w7WASHanaerobic	HVM006	NA	No	No	No	7	HVM	Week7	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek7	WASH	HVM_WASH	HVM_WASH_Week7	vaginal_wash	anaerobic	NA	No	No	No	No	4	0.12248506
+HVMv007w7WASHaerobic	HVM007	NA	No	No	No	7	HVM	Week7	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek7	WASH	HVM_WASH	HVM_WASH_Week7	vaginal_wash	aerobic	NA	No	No	No	No	3	0.84371077
+HVMv007w7WASHanaerobic	HVM007	NA	No	No	No	7	HVM	Week7	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek7	WASH	HVM_WASH	HVM_WASH_Week7	vaginal_wash	anaerobic	NA	No	No	No	No	6	1.1743564
+HVMv009w7WASHaerobic	HVM009	NA	No	No	No	7	HVM	Week7	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek7	WASH	HVM_WASH	HVM_WASH_Week7	vaginal_wash	aerobic	NA	No	No	No	No	5	0.67072936
+HVMv009w7WASHanaerobic	HVM009	NA	No	No	No	7	HVM	Week7	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek7	WASH	HVM_WASH	HVM_WASH_Week7	vaginal_wash	anaerobic	NA	No	No	No	No	3	0.80556249
+HVMv010w7WASHaerobic	HVM010	NA	No	No	No	7	HVM	Week7	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek7	WASH	HVM_WASH	HVM_WASH_Week7	vaginal_wash	aerobic	NA	No	No	No	No	1	0
+HVMv010w7WASHanaerobic	HVM010	NA	No	No	No	7	HVM	Week7	True Sample	CMMR_HVM	CMMR_HVMw11	HVMWeek7	WASH	HVM_WASH	HVM_WASH_Week7	vaginal_wash	anaerobic	NA	No	No	No	No	4	0.92129687
+HVMLinoc1	HVMLinoc	NA	No	No	No	0	HVML	Inoculum	True Sample	SeqCoast	SeqCoast	HVMLInoculum	F-1	HVML_F-1	HVML_F-1Inoculum	vaginal	anaerobic	HVML_inoculum	Yes	No	No	No	11	3.18277363
+HVMLinoc2	HVMLinoc	NA	No	No	No	2	HVML	Inoculum	True Sample	SeqCoast	SeqCoast	HVMLInoculum	F-1	HVML_F-1	HVML_F-1Inoculum	vaginal	anaerobic	HVML_inoculum	Yes	No	No	No	5	1.86001183
+HVML3NYEAR	HVML03	NA	Yes	No	No	50	HVML	Aged	True Sample	SeqCoast	SeqCoast	HVMLAged	F0	HVML_F0	HVML_F0Aged	vaginal	anaerobic	NA	No	Yes	No	No	7	2.15388499
+HVML5RYEAR	HVML05	NA	Yes	No	No	50	HVML	Aged	True Sample	SeqCoast	SeqCoast	HVMLAged	F0	HVML_F0	HVML_F0Aged	vaginal	anaerobic	NA	No	Yes	No	No	22	4.00545706
+HVML6NYEAR	HVML06	NA	Yes	No	No	50	HVML	Aged	True Sample	SeqCoast	SeqCoast	HVMLAged	F0	HVML_F0	HVML_F0Aged	vaginal	anaerobic	NA	No	Yes	No	No	5	1.63436171
+HVML7RYEAR	HVML07	NA	Yes	No	No	50	HVML	Aged	True Sample	SeqCoast	SeqCoast	HVMLAged	F0	HVML_F0	HVML_F0Aged	vaginal	anaerobic	NA	No	Yes	No	No	4	1.88803415
+HVML8LRYEAR	HVML08	NA	Yes	No	No	50	HVML	Aged	True Sample	SeqCoast	SeqCoast	HVMLAged	F0	HVML_F0	HVML_F0Aged	vaginal	anaerobic	NA	No	Yes	No	No	9	2.46188427
+HVML01w04	HVML01		No	No	No	4	HVML	Week4	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLWeek4	F0	HVML_F0	HVML_F0Week4	vaginal	anaerobic	HVML_w4	Yes	Yes	Yes	No	16	2.29628397
+HVML02w04	HVML02		No	No	No	4	HVML	Week4	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLWeek4	F0	HVML_F0	HVML_F0Week4	vaginal	anaerobic	HVML_w4	Yes	Yes	Yes	No	30	2.24606335
+HVML03w04	HVML03		Yes	No	No	4	HVML	Week4	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLWeek4	F0	HVML_F0	HVML_F0Week4	vaginal	anaerobic	HVML_w4	Yes	Yes	Yes	No	28	2.13372455
+HVML05w04	HVML05		Yes	No	No	4	HVML	Week4	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLWeek4	F0	HVML_F0	HVML_F0Week4	vaginal	anaerobic	HVML_w4	Yes	Yes	Yes	No	19	1.93690874
+HVML06w4	HVML06		Yes	No	No	4	HVML	Week4	True Sample	SeqCoast	SeqCoast	HVMLWeek4	F0	HVML_F0	HVML_F0Week4	vaginal	anaerobic	HVML_w4	No	No	Yes	No	23	4.09833266
+HVML07w04	HVML07		Yes	No	No	4	HVML	Week4	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLWeek4	F0	HVML_F0	HVML_F0Week4	vaginal	anaerobic	HVML_w4	Yes	Yes	Yes	No	15	1.50644941
+HVML08w04	HVML08		Yes	No	No	4	HVML	Week4	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLWeek4	F0	HVML_F0	HVML_F0Week4	vaginal	anaerobic	HVML_w4	Yes	Yes	Yes	No	16	0.63224318
+HVML09w04	HVML09		No	No	No	4	HVML	Week4	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLWeek4	F0	HVML_F0	HVML_F0Week4	vaginal	anaerobic	HVML_w4	Yes	Yes	Yes	No	15	1.60705919
+HVML10w04	HVML10		No	No	No	4	HVML	Week4	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLWeek4	F0	HVML_F0	HVML_F0Week4	vaginal	anaerobic	HVML_w4	Yes	Yes	Yes	No	20	1.62025842
+HVML192YEAR	HVML192	NA	No	No	No	50	HVML	Aged	True Sample	SeqCoast	SeqCoast	HVMLAged	F1	HVML_F1	HVML_F1Aged	vaginal	anaerobic	NA	No	Yes	No	No	16	3.06517007
+HVML193YEAR	HVML193	NA	No	No	No	50	HVML	Aged	True Sample	SeqCoast	SeqCoast	HVMLAged	F1	HVML_F1	HVML_F1Aged	vaginal	anaerobic	NA	No	Yes	No	No	16	1.0864794
+HVML194YEAR	HVML194	NA	No	No	No	50	HVML	Aged	True Sample	SeqCoast	SeqCoast	HVMLAged	F1	HVML_F1	HVML_F1Aged	vaginal	anaerobic	NA	No	Yes	No	No	15	1.11493748
+HVML195YEAR	HVML195	NA	No	No	No	50	HVML	Aged	True Sample	SeqCoast	SeqCoast	HVMLAged	F1	HVML_F1	HVML_F1Aged	vaginal	anaerobic	NA	No	Yes	No	No	22	2.29719288
+HVML198YEAR	HVML198	NA	No	No	No	50	HVML	Aged	True Sample	SeqCoast	SeqCoast	HVMLAged	F1	HVML_F1	HVML_F1Aged	vaginal	anaerobic	NA	No	Yes	No	No	14	0.0530099
+HVML199YEAR	HVML199	NA	No	No	No	50	HVML	Aged	True Sample	SeqCoast	SeqCoast	HVMLAged	F1	HVML_F1	HVML_F1Aged	vaginal	anaerobic	NA	No	Yes	No	No	15	0.2477942
+HVML200YEAR	HVML200	NA	No	No	No	50	HVML	Aged	True Sample	SeqCoast	SeqCoast	HVMLAged	F1	HVML_F1	HVML_F1Aged	vaginal	anaerobic	NA	No	Yes	No	No	10	0.38243135
+HVML207YEAR	HVML207	NA	No	No	No	50	HVML	Aged	True Sample	SeqCoast	SeqCoast	HVMLAged	F1	HVML_F1	HVML_F1Aged	vaginal	anaerobic	NA	No	Yes	No	No	8	0.01175545
+HVML208YEAR	HVML208	NA	No	No	No	50	HVML	Aged	True Sample	SeqCoast	SeqCoast	HVMLAged	F1	HVML_F1	HVML_F1Aged	vaginal	anaerobic	NA	No	Yes	No	No	20	1.77061108
+HVML209YEAR	HVML209	NA	No	No	No	50	HVML	Aged	True Sample	SeqCoast	SeqCoast	HVMLAged	F1	HVML_F1	HVML_F1Aged	vaginal	anaerobic	NA	No	Yes	No	No	6	0.2149294
+HVML210YEAR	HVML210	NA	No	No	No	50	HVML	Aged	True Sample	SeqCoast	SeqCoast	HVMLAged	F1	HVML_F1	HVML_F1Aged	vaginal	anaerobic	NA	No	Yes	No	No	18	0.57487792
+HVML211YEAR	HVML211	NA	No	No	No	50	HVML	Aged	True Sample	SeqCoast	SeqCoast	HVMLAged	F1	HVML_F1	HVML_F1Aged	vaginal	anaerobic	NA	No	Yes	No	No	16	0.36778248
+HVML212YEAR	HVML212	NA	No	No	No	50	HVML	Aged	True Sample	SeqCoast	SeqCoast	HVMLAged	F1	HVML_F1	HVML_F1Aged	vaginal	anaerobic	NA	No	Yes	No	No	14	0.06999862
+HVML217YEAR	HVML217	NA	No	No	No	50	HVML	Aged	True Sample	SeqCoast	SeqCoast	HVMLAged	F1	HVML_F1	HVML_F1Aged	vaginal	anaerobic	NA	No	Yes	No	No	8	2.23691962
+HVML222YEAR	HVML222	NA	No	No	No	50	HVML	Aged	True Sample	SeqCoast	SeqCoast	HVMLAged	F1	HVML_F1	HVML_F1Aged	vaginal	anaerobic	NA	No	Yes	No	No	12	0.16157504
+H01D0	HVML21		Yes	No	No	4	HVML	BL_1mo	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLBL	F1	HVML_F1	HVML_F1BL	vaginal	anaerobic	NA	No	No	No	Yes	11	2.85531626
+H02D0	HVML22		Yes	No	No	4	HVML	BL_1mo	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLBL	F1	HVML_F1	HVML_F1BL	vaginal	anaerobic	NA	No	No	No	Yes	3	1.57491804
+H03Do	HVML23		Yes	No	No	4	HVML	BL_1mo	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLBL	F1	HVML_F1	HVML_F1BL	vaginal	anaerobic	NA	No	No	No	Yes	4	1.56362549
+H04D0	HVML24		Yes	No	No	4	HVML	BL_1mo	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLBL	F1	HVML_F1	HVML_F1BL	vaginal	anaerobic	NA	No	No	No	Yes	8	2.46812815
+H05D0	HVML31		Yes	No	No	4	HVML	BL_1mo	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLBL	F1	HVML_F1	HVML_F1BL	vaginal	anaerobic	NA	No	No	No	Yes	7	1.93388816
+H06D0	HVML32		Yes	No	No	4	HVML	BL_1mo	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLBL	F1	HVML_F1	HVML_F1BL	vaginal	anaerobic	NA	No	No	No	Yes	12	0.96568094
+H07D0	HVML33		Yes	No	No	4	HVML	BL_1mo	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLBL	F1	HVML_F1	HVML_F1BL	vaginal	anaerobic	NA	No	No	No	Yes	10	2.23272192
+H08D0	HVML34		Yes	No	No	4	HVML	BL_1mo	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLBL	F1	HVML_F1	HVML_F1BL	vaginal	anaerobic	NA	No	No	No	Yes	6	2.36902833
+H09D0	HVML42		No	No	No	4	HVML	BL_1mo	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLBL	F1	HVML_F1	HVML_F1BL	vaginal	anaerobic	NA	No	No	No	Yes	15	3.06697652
+H10D0	HVML43		Yes	No	No	4	HVML	BL_1mo	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLBL	F1	HVML_F1	HVML_F1BL	vaginal	anaerobic	NA	No	No	No	Yes	16	3.5029506
+H11D0	HVML35		Yes	No	No	4	HVML	BL_1mo	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLBL	F1	HVML_F1	HVML_F1BL	vaginal	anaerobic	NA	No	No	No	Yes	38	4.88715883
+HVML21	HVML21	6.57	Yes	No	No	0	HVML	BL	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLBL	F1	HVML_F1	HVML_F1BL	vaginal	anaerobic	NA	No	Yes	Yes	Yes	31	4.01908848
+HVML22	HVML22	6.57	Yes	No	No	0	HVML	BL	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLBL	F1	HVML_F1	HVML_F1BL	vaginal	anaerobic	NA	No	Yes	Yes	Yes	13	2.9107251
+HVML23	HVML23	6.57	Yes	No	No	0	HVML	BL	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLBL	F1	HVML_F1	HVML_F1BL	vaginal	anaerobic	NA	No	Yes	Yes	Yes	6	1.78956366
+HVML24	HVML24	6.57	Yes	No	No	0	HVML	BL	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLBL	F1	HVML_F1	HVML_F1BL	vaginal	anaerobic	NA	No	Yes	Yes	Yes	26	1.84791242
+HVML31	HVML31	6.57	Yes	No	No	0	HVML	BL	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLBL	F1	HVML_F1	HVML_F1BL	vaginal	anaerobic	NA	No	Yes	Yes	Yes	32	3.94096391
+HVML32	HVML32	6.57	Yes	No	No	0	HVML	BL	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLBL	F1	HVML_F1	HVML_F1BL	vaginal	anaerobic	NA	No	Yes	Yes	Yes	9	0.2005319
+HVML33	HVML33	6.57	Yes	No	No	0	HVML	BL	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLBL	F1	HVML_F1	HVML_F1BL	vaginal	anaerobic	NA	No	Yes	Yes	Yes	20	0.80374529
+HVML34	HVML34	6.43	Yes	No	No	0	HVML	BL	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLBL	F1	HVML_F1	HVML_F1BL	vaginal	anaerobic	NA	No	Yes	Yes	Yes	11	1.59227673
+HVML35	HVML35	6.43	Yes	No	No	0	HVML	BL	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLBL	F1	HVML_F1	HVML_F1BL	vaginal	anaerobic	NA	No	Yes	Yes	Yes	9	2.46557193
+HVML43	HVML43	6.43	Yes	No	No	0	HVML	BL	True Sample	CMMR_HVML	CMMR_HVML_w4	HVMLBL	F1	HVML_F1	HVML_F1BL	vaginal	anaerobic	NA	No	Yes	Yes	Yes	39	4.96930664
+VSP001	VSP001		No	No	No	0	VSP	BL	True Sample	HUVAMI2	HUVAMI2_BL	VSPBL	F-1	VSP_F-1	VSP_F-1BL	vaginal	anaerobic	HVM_inoculum	Yes	No	No	No	20	2.70684862
+VSP002	VSP002		No	No	No	0	VSP	BL	True Sample	HUVAMI2	HUVAMI2_BL	VSPBL	F-1	VSP_F-1	VSP_F-1BL	vaginal	anaerobic	HVM_inoculum	Yes	No	No	No	2	0.10559104
+VSP003	VSP003		No	No	No	0	VSP	BL	True Sample	HUVAMI2	HUVAMI2_BL	VSPBL	F-1	VSP_F-1	VSP_F-1BL	vaginal	anaerobic	HVM_inoculum	Yes	No	No	No	7	0.06356419
+VSP004	VSP004		No	No	No	0	VSP	BL	True Sample	HUVAMI2	HUVAMI2_BL	VSPBL	F-1	VSP_F-1	VSP_F-1BL	vaginal	anaerobic	HVM_inoculum	Yes	No	No	No	7	0.21326274
+VSP005	VSP005		No	No	No	0	VSP	BL	True Sample	HUVAMI2	HUVAMI2_BL	VSPBL	F-1	VSP_F-1	VSP_F-1BL	vaginal	anaerobic	HVM_inoculum	Yes	No	No	No	20	1.83325017
+VSP006	VSP006		No	No	No	0	VSP	BL	True Sample	HUVAMI2	HUVAMI2_BL	VSPBL	F-1	VSP_F-1	VSP_F-1BL	vaginal	anaerobic	HVM_inoculum	Yes	No	No	No	26	0.53523826
+VSP007	VSP007		No	No	No	0	VSP	BL	True Sample	HUVAMI2	HUVAMI2_BL	VSPBL	F-1	VSP_F-1	VSP_F-1BL	vaginal	anaerobic	HVM_inoculum	Yes	No	No	No	35	0.84495843
+VSP008	VSP008		No	No	No	0	VSP	BL	True Sample	HUVAMI2	HUVAMI2_BL	VSPBL	F-1	VSP_F-1	VSP_F-1BL	vaginal	anaerobic	HVM_inoculum	Yes	No	No	No	11	1.69289935
+VSP009	VSP009		No	No	No	0	VSP	BL	True Sample	HUVAMI2	HUVAMI2_BL	VSPBL	F-1	VSP_F-1	VSP_F-1BL	vaginal	anaerobic	HVM_inoculum	Yes	No	No	No	11	0.81107343
+VSP010	VSP010		No	No	No	0	VSP	BL	True Sample	HUVAMI2	HUVAMI2_BL	VSPBL	F-1	VSP_F-1	VSP_F-1BL	vaginal	anaerobic	HVM_inoculum	Yes	No	No	No	3	0.00676818
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								
+																								

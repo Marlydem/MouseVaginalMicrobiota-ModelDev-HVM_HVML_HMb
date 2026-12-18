@@ -1,0 +1,33 @@
+sample_name	mouse_origid	Transfer	paired_samples	Infections	compare_sites	tp	Line	Timepoint	Sample_or_Control	Batch	Group	Generation	Line_F_TP	Site	Condition	Original	pcoa_lines	pcoa_ages	pcoa_generations	shannon_entropy	Mouse_name	Mouse_line_gen	Swab_timepoint	Generation_unused	Line_TP	Tube_name	Exp_ID	Treatment	Timepoint_Sac
+AIGHH92D0	AIGHH92	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	0.067151683	AIGH_H92	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H92	expH7	P. bivia StrepR	D01
+AIGHH34A0	AIGHH34	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	0.57721723	AIGH_H34	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H34	exp H2	P. bivia StrepR	A07
+AIGHH71D0	AIGHH71	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	0.663896469	AIGH_H71	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H71	expH4	P. bivia StrepR	A07
+AIGHH46D0	AIGHH46	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.056512593	AIGH_H46	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H46	expH3	P. bivia StrepR	A07
+AIGHH87D0	AIGHH87	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.230718706	AIGH_H87	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H87	expH6	P. bivia StrepR	D01
+AIGHH35D0	AIGHH35	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.23457746	AIGH_H35	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H35	exp H2	P. bivia StrepR	A07
+AIGHH33D0	AIGHH33	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.263421739	AIGH_H33	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H33	exp H2	P. bivia StrepR	A01
+AIGHH20D0	AIGHH20	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.505154403	AIGH_H20	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H20	exp H2	P. bivia StrepR	D01
+AIGHH69D0	AIGHH69	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.670670971	AIGH_H69	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H69	expH4	P. bivia StrepR	A07
+AIGHH48D0	AIGHH48	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.95375093	AIGH_H48	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H48	expH3	P. bivia StrepR	A01
+AIGHH33A0	AIGHH33	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	1.961591022	AIGH_H33	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H33	exp H2	P. bivia StrepR	A01
+AIGHH67A0	AIGHH67	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.099458046	AIGH_H67	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H67	expH4	P. bivia StrepR	A01
+AIGHH88D0	AIGHH88	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.112977642	AIGH_H88	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H88	expH6	P. bivia StrepR	D01
+AIGHH64D0	AIGHH64	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.125359709	AIGH_H64	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H64	expH4	P. bivia StrepR	A01
+AIGHH34D0	AIGHH34	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.26053936	AIGH_H34	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H34	exp H2	P. bivia StrepR	A07
+AIGHH50A0	AIGHH50	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.377780784	AIGH_H50	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H50	expH3	P. bivia StrepR	A07
+AIGHH71A0	AIGHH71	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.411275768	AIGH_H71	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H71	expH4	P. bivia StrepR	A07
+AIGHH50D0	AIGHH50	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.514283324	AIGH_H50	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H50	expH3	P. bivia StrepR	A07
+AIGHH19D0	AIGHH19	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.579633049	AIGH_H19	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H19	exp H2	P. bivia StrepR	D01
+AIGHH64A0	AIGHH64	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.600738986	AIGH_H64	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H64	expH4	P. bivia StrepR	A01
+AIGHH46A0	AIGHH46	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.627396825	AIGH_H46	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H46	expH3	P. bivia StrepR	A07
+AIGHH47A0	AIGHH47	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.661968615	AIGH_H47	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H47	expH3	P. bivia StrepR	A01
+AIGHH48A0	AIGHH48	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.734824254	AIGH_H48	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H48	expH3	P. bivia StrepR	A01
+AIGHH68A0	AIGHH68	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.913906964	AIGH_H68	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H68	expH4	P. bivia StrepR	A01
+AIGHH68D0	AIGHH68	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.969262457	AIGH_H68	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H68	expH4	P. bivia StrepR	A01
+AIGHH70D0	AIGHH70	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	3.020594815	AIGH_H70	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H70	expH4	P. bivia StrepR	A07
+AIGHH35A0	AIGHH35	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	3.117483459	AIGH_H35	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H35	exp H2	P. bivia StrepR	A07
+AIGHH47D0	AIGHH47	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	3.587259308	AIGH_H47	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H47	expH3	P. bivia StrepR	A01
+AIGHH91D0	AIGHH91	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	3.632494888	AIGH_H91	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H91	expH7	P. bivia StrepR	D01
+AIGHH70A0	AIGHH70	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	3.865915507	AIGH_H70	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H70	expH4	P. bivia StrepR	A07
+AIGHH67D0	AIGHH67	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	4.110449951	AIGH_H67	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H67	expH4	P. bivia StrepR	A01
+AIGHH69A0	AIGHH69	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	4.952676136	AIGH_H69	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H69	expH4	P. bivia StrepR	A07

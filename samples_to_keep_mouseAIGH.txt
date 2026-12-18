@@ -1,0 +1,522 @@
+sample_name	mouse_origid	Transfer	paired_samples	Infections	compare_sites	tp	Line	Timepoint	Sample_or_Control	Batch	Group	Generation	Line_F_TP	Site	Condition	Original	pcoa_lines	pcoa_ages	pcoa_generations	shannon_entropy	Mouse_name	Mouse_line_gen	Swab_timepoint	Generation_unused	Line_TP	Tube_name	Exp_ID	Treatment	Timepoint_Sac
+AIGHH01D0	AIGHH01	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.752656071	AIGH_H01	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H01	expH1	GBS A909	D01
+AIGHH02A0	AIGHH02	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	3.741593771	AIGH_H02	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H02	expH1	GBS A909	A01
+AIGHH02D0	AIGHH02	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.999966398	AIGH_H02	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H02	expH1	GBS A909	A01
+AIGHH03A0	AIGHH03	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.409279278	AIGH_H03	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H03	expH1	GBS A909	A07
+AIGHH03D0	AIGHH03	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	0.030477403	AIGH_H03	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H03	expH1	GBS A909	A07
+AIGHH04D0	AIGHH04	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	0.727692331	AIGH_H04	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H04	expH1	GBS A909	D01
+AIGHH05A16	AIGHH05	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.301886919	AIGH_H05	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H05	expH1	GBS A909	A01
+AIGHH05D0	AIGHH05	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.246178219	AIGH_H05	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H05	expH1	GBS A909	A01
+AIGHH06A0	AIGHH06	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	1.72035436	AIGH_H06	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H06	expH1	GBS A909	A07
+AIGHH06D0	AIGHH06	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.567473614	AIGH_H06	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H06	expH1	GBS A909	A07
+AIGHH07D0	AIGHH07	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.625421301	AIGH_H07	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H07	expH1	Mock 0.5% glycerol in PBS	D01
+AIGHH08A0	AIGHH08	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	1.672255391	AIGH_H08	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H08	expH1	Mock 0.5% glycerol in PBS	A07
+AIGHH08D0	AIGHH08	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.196709641	AIGH_H08	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H08	expH1	Mock 0.5% glycerol in PBS	A07
+AIGHH09A0	AIGHH09	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.706254092	AIGH_H09	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H09	expH1	Mock 0.5% glycerol in PBS	A01
+AIGHH09D0	AIGHH09	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.11326756	AIGH_H09	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H09	expH1	Mock 0.5% glycerol in PBS	A01
+AIGHH100D0	AIGHH100	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.947575634	AIGH_H100	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H100	expH10	L. crispatus (VSP002.1 StrepR)	D01
+AIGHH101D0	AIGHH101	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	0.047159411	AIGH_H101	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H101	expH10	L. crispatus (VSP002.1 StrepR)	D01
+AIGHH102D0	AIGHH102	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	0.010168345	AIGH_H102	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H102	expH10	L. crispatus (VSP002.1 StrepR)	D01
+AIGHH11A0	AIGHH11	No	No	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	0.239005436	AIGH_H11	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H11	expH1	Mock 0.5% glycerol in PBS	A01
+AIGHH12A0	AIGHH12	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.387558528	AIGH_H12	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H12	expH1	Mock 0.5% glycerol in PBS	A07
+AIGHH12D0	AIGHH12	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.358320965	AIGH_H12	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H12	expH1	Mock 0.5% glycerol in PBS	A07
+AIGHH13D0	AIGHH13	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.111085163	AIGH_H13	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H13	exp H2	Mock 0.5% glycerol in PBS	D01
+AIGHH14D0	AIGHH14	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.042961562	AIGH_H14	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H14	exp H2	Mock 0.5% glycerol in PBS	D01
+AIGHH17D0	AIGHH17	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	3.568610591	AIGH_H17	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H17	exp H2	GBS A909	D01
+AIGHH18D0	AIGHH18	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	3.003069681	AIGH_H18	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H18	exp H2	GBS A909	D01
+AIGHH19D0	AIGHH19	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.579633049	AIGH_H19	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H19	exp H2	P. bivia StrepR	D01
+AIGHH20D0	AIGHH20	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.505154403	AIGH_H20	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H20	exp H2	P. bivia StrepR	D01
+AIGHH21A0	AIGHH21	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	1.476584153	AIGH_H21	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H21	exp H2	Mock 0.5% glycerol in PBS	A01
+AIGHH21D0	AIGHH21	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.881789824	AIGH_H21	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H21	exp H2	Mock 0.5% glycerol in PBS	A01
+AIGHH22A0	AIGHH22	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	1.773180011	AIGH_H22	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H22	exp H2	Mock 0.5% glycerol in PBS	A01
+AIGHH22D0	AIGHH22	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.244933235	AIGH_H22	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H22	exp H2	Mock 0.5% glycerol in PBS	A01
+AIGHH23A0	AIGHH23	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.258727862	AIGH_H23	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H23	exp H2	Mock 0.5% glycerol in PBS	A07
+AIGHH23D0	AIGHH23	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.826966203	AIGH_H23	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H23	exp H2	Mock 0.5% glycerol in PBS	A07
+AIGHH24A0	AIGHH24	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	0.280645897	AIGH_H24	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H24	exp H2	Mock 0.5% glycerol in PBS	A07
+AIGHH24D0	AIGHH24	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.300421881	AIGH_H24	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H24	exp H2	Mock 0.5% glycerol in PBS	A07
+AIGHH29A0	AIGHH29	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	1.577976364	AIGH_H29	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H29	exp H2	GBS A909	A01
+AIGHH29D0	AIGHH29	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	0	AIGH_H29	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H29	exp H2	GBS A909	A01
+AIGHH30A0	AIGHH30	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	1.975350525	AIGH_H30	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H30	exp H2	GBS A909	A07
+AIGHH30D0	AIGHH30	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.5580297	AIGH_H30	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H30	exp H2	GBS A909	A07
+AIGHH31A0	AIGHH31	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	1.515743782	AIGH_H31	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H31	exp H2	GBS A909	A07
+AIGHH31D0	AIGHH31	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.89127873	AIGH_H31	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H31	exp H2	GBS A909	A07
+AIGHH32A0	AIGHH32	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	0.072144728	AIGH_H32	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H32	exp H2	GBS A909	A01
+AIGHH32D0	AIGHH32	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	3.402954211	AIGH_H32	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H32	exp H2	GBS A909	A01
+AIGHH33A0	AIGHH33	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	1.961591022	AIGH_H33	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H33	exp H2	P. bivia StrepR	A01
+AIGHH33D0	AIGHH33	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.263421739	AIGH_H33	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H33	exp H2	P. bivia StrepR	A01
+AIGHH34A0	AIGHH34	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	0.57721723	AIGH_H34	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H34	exp H2	P. bivia StrepR	A07
+AIGHH34D0	AIGHH34	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.26053936	AIGH_H34	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H34	exp H2	P. bivia StrepR	A07
+AIGHH35A0	AIGHH35	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	3.117483459	AIGH_H35	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H35	exp H2	P. bivia StrepR	A07
+AIGHH35D0	AIGHH35	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.23457746	AIGH_H35	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H35	exp H2	P. bivia StrepR	A07
+AIGHH36A0	AIGHH36	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.331960021	AIGH_H36	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H36	expH3	Mock 0.5% glycerol in PBS	A01
+AIGHH36D0	AIGHH36	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.358692517	AIGH_H36	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H36	expH3	Mock 0.5% glycerol in PBS	A01
+AIGHH37A0	AIGHH37	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.665285142	AIGH_H37	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H37	expH3	Mock 0.5% glycerol in PBS	A07
+AIGHH37D0	AIGHH37	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	0	AIGH_H37	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H37	expH3	Mock 0.5% glycerol in PBS	A07
+AIGHH42A0	AIGHH42	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	1.490491462	AIGH_H42	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H42	expH3	GBS A909	A01
+AIGHH42D0	AIGHH42	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.631368445	AIGH_H42	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H42	expH3	GBS A909	A01
+AIGHH43A0	AIGHH43	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	1.451273644	AIGH_H43	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H43	expH3	GBS A909	A07
+AIGHH43D0	AIGHH43	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	0.140428742	AIGH_H43	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H43	expH3	GBS A909	A07
+AIGHH44D0	AIGHH44	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.64340484	AIGH_H44	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H44	expH3	GBS A909	A01
+AIGHH45A0	AIGHH45	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	1.358616338	AIGH_H45	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H45	expH3	GBS A909	A07
+AIGHH45D0	AIGHH45	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	3.033603044	AIGH_H45	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H45	expH3	GBS A909	A07
+AIGHH46A0	AIGHH46	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.627396825	AIGH_H46	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H46	expH3	P. bivia StrepR	A07
+AIGHH46D0	AIGHH46	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.056512593	AIGH_H46	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H46	expH3	P. bivia StrepR	A07
+AIGHH47A0	AIGHH47	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.661968615	AIGH_H47	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H47	expH3	P. bivia StrepR	A01
+AIGHH47D0	AIGHH47	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	3.587259308	AIGH_H47	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H47	expH3	P. bivia StrepR	A01
+AIGHH48A0	AIGHH48	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.734824254	AIGH_H48	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H48	expH3	P. bivia StrepR	A01
+AIGHH48D0	AIGHH48	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.95375093	AIGH_H48	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H48	expH3	P. bivia StrepR	A01
+AIGHH50A0	AIGHH50	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.377780784	AIGH_H50	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H50	expH3	P. bivia StrepR	A07
+AIGHH50D0	AIGHH50	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.514283324	AIGH_H50	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H50	expH3	P. bivia StrepR	A07
+AIGHH52A0	AIGHH52	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.164755313	AIGH_H52	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H52	expH4	Mock 0.5% glycerol in PBS	A01
+AIGHH52D0	AIGHH52	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.234977457	AIGH_H52	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H52	expH4	Mock 0.5% glycerol in PBS	A01
+AIGHH53A0	AIGHH53	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	3.179124597	AIGH_H53	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H53	expH4	Mock 0.5% glycerol in PBS	A07
+AIGHH53D0	AIGHH53	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.379723004	AIGH_H53	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H53	expH4	Mock 0.5% glycerol in PBS	A07
+AIGHH56A0	AIGHH56	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	1.865573434	AIGH_H56	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H56	expH4	L. crispatus (VSP002.1 StrepR)	A01
+AIGHH56D0	AIGHH56	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.423474786	AIGH_H56	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H56	expH4	L. crispatus (VSP002.1 StrepR)	A01
+AIGHH57A0	AIGHH57	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	4.220461916	AIGH_H57	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H57	expH4	L. crispatus (VSP002.1 StrepR)	A01
+AIGHH57D0	AIGHH57	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	0.080390411	AIGH_H57	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H57	expH4	L. crispatus (VSP002.1 StrepR)	A01
+AIGHH58A0	AIGHH58	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.31420119	AIGH_H58	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H58	expH4	L. crispatus (VSP002.1 StrepR)	A01
+AIGHH58D0	AIGHH58	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.695525128	AIGH_H58	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H58	expH4	L. crispatus (VSP002.1 StrepR)	A01
+AIGHH59A0	AIGHH59	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	0.070427418	AIGH_H59	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H59	expH4	L. crispatus (VSP002.1 StrepR)	A07
+AIGHH59D0	AIGHH59	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.390267071	AIGH_H59	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H59	expH4	L. crispatus (VSP002.1 StrepR)	A07
+AIGHH60A0	AIGHH60	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	0.177702393	AIGH_H60	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H60	expH4	L. crispatus (VSP002.1 StrepR)	A07
+AIGHH60D0	AIGHH60	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	0.064119822	AIGH_H60	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H60	expH4	L. crispatus (VSP002.1 StrepR)	A07
+AIGHH61A0	AIGHH61	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.653440045	AIGH_H61	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H61	expH4	L. crispatus (VSP002.1 StrepR)	A07
+AIGHH61D0	AIGHH61	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	3.675642211	AIGH_H61	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H61	expH4	L. crispatus (VSP002.1 StrepR)	A07
+AIGHH64A0	AIGHH64	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.600738986	AIGH_H64	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H64	expH4	P. bivia StrepR	A01
+AIGHH64D0	AIGHH64	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.125359709	AIGH_H64	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H64	expH4	P. bivia StrepR	A01
+AIGHH67A0	AIGHH67	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.099458046	AIGH_H67	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H67	expH4	P. bivia StrepR	A01
+AIGHH67D0	AIGHH67	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	4.110449951	AIGH_H67	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H67	expH4	P. bivia StrepR	A01
+AIGHH68A0	AIGHH68	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.913906964	AIGH_H68	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H68	expH4	P. bivia StrepR	A01
+AIGHH68D0	AIGHH68	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.969262457	AIGH_H68	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H68	expH4	P. bivia StrepR	A01
+AIGHH69A0	AIGHH69	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	4.952676136	AIGH_H69	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H69	expH4	P. bivia StrepR	A07
+AIGHH69D0	AIGHH69	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.670670971	AIGH_H69	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H69	expH4	P. bivia StrepR	A07
+AIGHH70A0	AIGHH70	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	3.865915507	AIGH_H70	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H70	expH4	P. bivia StrepR	A07
+AIGHH70D0	AIGHH70	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	3.020594815	AIGH_H70	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H70	expH4	P. bivia StrepR	A07
+AIGHH71A0	AIGHH71	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.411275768	AIGH_H71	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H71	expH4	P. bivia StrepR	A07
+AIGHH71D0	AIGHH71	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	0.663896469	AIGH_H71	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H71	expH4	P. bivia StrepR	A07
+AIGHH73A0	AIGHH73	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	1.759503651	AIGH_H73	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H73	expH5	Mock 0.5% glycerol in PBS	A07 (stock)
+AIGHH73D0	AIGHH73	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.59078536	AIGH_H73	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H73	expH5	Mock 0.5% glycerol in PBS	A07 (stock)
+AIGHH74A0	AIGHH74	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.371565464	AIGH_H74	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H74	expH5	Mock 0.5% glycerol in PBS	A07
+AIGHH74D0	AIGHH74	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	0.031325014	AIGH_H74	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H74	expH5	Mock 0.5% glycerol in PBS	A07
+AIGHH75A0	AIGHH75	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	1.793206105	AIGH_H75	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H75	expH5	Mock 0.5% glycerol in PBS	A07
+AIGHH75D0	AIGHH75	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	0.968808292	AIGH_H75	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H75	expH5	Mock 0.5% glycerol in PBS	A07
+AIGHH78A0	AIGHH78	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	0.921928095	AIGH_H78	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H78	expH5	L. crispatus (VSP002.1 StrepR)	A07
+AIGHH78D0	AIGHH78	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.99100023	AIGH_H78	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H78	expH5	L. crispatus (VSP002.1 StrepR)	A07
+AIGHH79A0	AIGHH79	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	0.428990177	AIGH_H79	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H79	expH5	L. crispatus (VSP002.1 StrepR)	A07
+AIGHH79D0	AIGHH79	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.158906309	AIGH_H79	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H79	expH5	L. crispatus (VSP002.1 StrepR)	A07
+AIGHH80A0	AIGHH80	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	1.089899769	AIGH_H80	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H80	expH5	GBS A909	A07 (stock)
+AIGHH80D0	AIGHH80	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.697497001	AIGH_H80	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H80	expH5	GBS A909	A07 (stock)
+AIGHH81A0	AIGHH81	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	1.651426892	AIGH_H81	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H81	expH5	GBS A909	A07 (stock)
+AIGHH81D0	AIGHH81	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	0.946727271	AIGH_H81	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H81	expH5	GBS A909	A07 (stock)
+AIGHH82D0	AIGHH82	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.494661222	AIGH_H82	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H82	expH6	Mock 0.5% glycerol in PBS	D01
+AIGHH83D0	AIGHH83	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.430254348	AIGH_H83	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H83	expH6	L. crispatus (VSP002.1 StrepR)	D01
+AIGHH84D0	AIGHH84	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.46435991	AIGH_H84	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H84	expH6	L. crispatus (VSP002.1 StrepR)	D01
+AIGHH85D0	AIGHH85	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.813544861	AIGH_H85	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H85	expH6	GBS A909	D01
+AIGHH86D0	AIGHH86	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.143501031	AIGH_H86	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H86	expH6	GBS A909	D01
+AIGHH87D0	AIGHH87	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.230718706	AIGH_H87	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H87	expH6	P. bivia StrepR	D01
+AIGHH88D0	AIGHH88	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.112977642	AIGH_H88	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H88	expH6	P. bivia StrepR	D01
+AIGHH91D0	AIGHH91	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	3.632494888	AIGH_H91	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H91	expH7	P. bivia StrepR	D01
+AIGHH92D0	AIGHH92	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	0.067151683	AIGH_H92	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H92	expH7	P. bivia StrepR	D01
+AIGHH93A0	AIGHH93	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	1.936877516	AIGH_H93	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H93	expH8	L. crispatus (VSP002.1 StrepR)	A07
+AIGHH93D0	AIGHH93	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	3.166702479	AIGH_H93	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H93	expH8	L. crispatus (VSP002.1 StrepR)	A07
+AIGHH94A0	AIGHH94	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	3.304888724	AIGH_H94	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H94	expH8	L. crispatus (VSP002.1 StrepR)	A07
+AIGHH94D0	AIGHH94	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	0.015064692	AIGH_H94	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H94	expH8	L. crispatus (VSP002.1 StrepR)	A07
+AIGHH95A0	AIGHH95	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	2.905718205	AIGH_H95	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H95	expH8	L. crispatus (VSP002.1 StrepR)	A07
+AIGHH95D0	AIGHH95	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	0.076471286	AIGH_H95	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H95	expH8	L. crispatus (VSP002.1 StrepR)	A07
+AIGHH96A0	AIGHH96	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	3.372189549	AIGH_H96	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H96	expH9	L. crispatus (VSP002.1 StrepR)	A01
+AIGHH96D0	AIGHH96	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.594414502	AIGH_H96	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H96	expH9	L. crispatus (VSP002.1 StrepR)	A01
+AIGHH97A0	AIGHH97	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	1	AIGH_H97	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H97	expH9	L. crispatus (VSP002.1 StrepR)	A01
+AIGHH97D0	AIGHH97	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	1.366079363	AIGH_H97	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H97	expH9	L. crispatus (VSP002.1 StrepR)	A01
+AIGHH98A0	AIGHH98	No	Yes	Yes	No	2	HMb	A0	True Sample	SeqCoast	HMbA0	Fx	HMb_FxA0	vaginal	anaerobic	NA	No	No	No	1.054200589	AIGH_H98	HMb_Fx	A0	Young	HMb_Young_A0	AIGH_H98	expH9	L. crispatus (VSP002.1 StrepR)	A01
+AIGHH98D0	AIGHH98	No	Yes	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.352981974	AIGH_H98	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H98	expH9	L. crispatus (VSP002.1 StrepR)	A01
+AIGHH99D0	AIGHH99	No	No	Yes	No	0	HMb	BL	True Sample	SeqCoast	HMbBL	Fx	HMb_FxBL	vaginal	anaerobic	NA	No	No	Yes	2.378813771	AIGH_H99	HMb_Fx	D0	Young	HMb_Young_D0	AIGH_H99	expH10	L. crispatus (VSP002.1 StrepR)	D01
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													
+																													

@@ -1,0 +1,13 @@
+sample_name	Group	Timepoint	Sample_or_Control	Batch	Batch_specifics
+13GBSd0	HMb	0	True Sample	CMMR_HVML	CMMR_HVML
+14GBSd0	HMb	0	True Sample	CMMR_HVM	CMMR_HVM
+15GBSd0	HMb	0	True Sample	CMMR_HVM	CMMR_HVM
+16GBSd0	HMb	0	True Sample	CMMR_HVM	CMMR_HVM
+13GBSd1	HMb	1	True Sample	CMMR_HVM	CMMR_HVM
+14GBSd1	HMb	1	True Sample	CMMR_HVM	CMMR_HVM
+15GBSd1	HMb	1	True Sample	CMMR_HVM	CMMR_HVM
+16GBSd1	HMb	1	True Sample	CMMR_HVM	CMMR_HVM
+13GBSd3	HMb	3	True Sample	CMMR_HVM	CMMR_HVM
+14GBSd3	HMb	3	True Sample	CMMR_HVM	CMMR_HVM
+15GBSd3	HMb	3	True Sample	CMMR_HVM	CMMR_HVM
+16GBSd3	HMb	3	True Sample	CMMR_HVM	CMMR_HVM
